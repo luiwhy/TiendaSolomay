@@ -1,14 +1,40 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tienda Mayo</title>
+
+    <!-- Conectar archivo CSS -->
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-    //agregar una imagen
-    <img src="imagen.jpg" alt="Imagen de la tienda">
-    <h1>Bienvenido a la tienda Mayo</h1>
-    
+
+    <!-- COMMIT 1: Crear encabezado y agregar imagen -->
+    <div class="encabezado">
+        <img src="imagen.jpg" alt="Logo de la tienda">
+        <h1>Bienvenido a la Tienda Mayo</h1>
+    </div>
+
+    <!-- COMMIT 2: Agregar menú -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#informacion">Información</a>
+        <a href="#productos">Productos</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- COMMIT 3: Agregar un contenedor -->
+    <div class="contenedor">
+        <h2 id="home">Bienvenido a nuestra tienda</h2>
+        <p id="informacion">Conoce nuestros productos y categorías.</p>
+
+        <div id="productos"></div>
+        <div id="categorias"></div>
+        <div id="contacto"></div>
+    </div>
+
 </body>
 </html>

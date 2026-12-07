@@ -1,0 +1,52 @@
+
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background-color: white;
+}
+
+/* COMMIT 1: Diseño del encabezado */
+.encabezado {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.encabezado img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+h1 {
+    color: #555;
+    font-size: 30px;
+}
+
+/* COMMIT 2: Diseño del menú */
+nav {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    background-color: #1769e8;
+    color: white;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #084bb5;
+}
+
+/* COMMIT 3: Diseño del contenedor */
+.contenedor {
+    margin-top: 35px;
+    padding: 20px;
+}

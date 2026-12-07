@@ -1,21 +1,24 @@
 
-/* Estilos generales */
+/* ESTILOS GENERALES */
 body {
     font-family: Arial, sans-serif;
     margin: 40px;
     background-color: white;
+    text-align: center;
 }
 
-/* COMMIT 1: Diseño del encabezado */
+/* COMMIT 1: ENCABEZADO */
 .encabezado {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 15px;
+    margin-bottom: 25px;
 }
 
 .encabezado img {
-    width: 55px;
-    height: 55px;
+    width: 65px;
+    height: 65px;
     object-fit: contain;
 }
 
@@ -24,10 +27,12 @@ h1 {
     font-size: 30px;
 }
 
-/* COMMIT 2: Diseño del menú */
+/* COMMIT 2: MENÚ */
 nav {
-    margin-top: 20px;
+    margin: 20px auto;
     display: flex;
+    justify-content: center;
+    align-items: center;
     gap: 12px;
     flex-wrap: wrap;
 }
@@ -45,8 +50,27 @@ nav a:hover {
     background-color: #084bb5;
 }
 
-/* COMMIT 3: Diseño del contenedor */
+/* COMMIT 3: CONTENEDOR */
 .contenedor {
-    margin-top: 35px;
-    padding: 20px;
+    margin: 35px auto;
+    padding: 25px;
+    border: 2px solid #1769e8;
+    border-radius: 10px;
+    background-color: #f5f8ff;
+    width: 80%;
+    min-height: 250px;
+    box-sizing: border-box;
+}
+
+.contenedor h2 {
+    color: #1769e8;
+}
+
+.contenedor h3 {
+    color: #444;
+}
+
+.contenedor p {
+    color: #555;
+    line-height: 1.6;
 }

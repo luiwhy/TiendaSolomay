@@ -74,3 +74,39 @@ nav a:hover {
     color: #555;
     line-height: 1.6;
 }
+
+
+/* MEJORAS DE DISEÑO */
+.contenedor {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+nav a {
+    transition: background-color 0.3s ease;
+}
+
+input, textarea {
+    width: 80%;
+    max-width: 400px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+button {
+    background-color: #1769e8;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #084bb5;
+}
